@@ -60,7 +60,8 @@ classDiagram
     PluginAdapter --> ContextBundle : provides context bundle
 ```
 
-|구성 요소 | 설명 | 
+## 주요 Module 요약
+|Module | 설명| 
 |-- | -- |
 |Context | 다양한 유형의 문맥을 추상화하는 기본 클래스 |
 |ContextBundle | 여러 개의 context를 묶어 검색 엔진에 전달 |
