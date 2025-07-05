@@ -68,3 +68,42 @@ SeaGOAT는 로컬 코드 기반의 context를 활용하여 LLM의 응답 정확�
 [LLM Client]
    └── OpenAI or Custom LLM API 호출
 ```
+
+## 아키텍처 다이어그램
+``` mermaid
+flowchart TD
+  User[사용자]
+  UI[VSCode Extension + Bilingual UI]
+  Controller[확장 컨트롤러(Localization / Plugin / Config)]
+  Agent[SeaGOAT Agent(LLM + Indexer)]
+  LLM[LLM API]
+
+  User --> UI
+  UI --> Controller
+  Controller --> Agent
+  Agent --> LLM
+```
+
+## 핵심 확장 구성 요소 설명
+- 1. Localization Manager
+다국어 지원을 위한 메시지 처리 모듈
+언어 리소스를 JSON/YAML 등으로 정의
+UI 출력 시 선택 언어에 맞춰 표시
+
+- 2. Bilingual UI
+영어/한국어 전환 또는 병렬 출력 모드 지원
+사용자 설정에 따라 언어 모드 선택 가능
+
+- 3. Plugin Loader
+새로운 기능을 독립 모듈로 추가 가능하게 함
+예: 사용자 프롬프트 전처리, 분석기 추가 등
+
+- 4. Config Detector
+사용자의 프로젝트 구조를 스캔
+.git, requirements.txt, package.json 등 감지
+자동으로 index 대상 지정 및 설정 적용
+
+- 5. Windows 지원 모듈
+경로 구문, 파일 퍼미션, background 실행 처리 개선
+Windows 10 이상에서 에이전트가 안정적으로 실행되도록 조정
+
