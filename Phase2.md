@@ -33,7 +33,7 @@ SeaGOAT를 다중 문맥(Multi-Context)을 인식하는 지능형 검색 도구�
 
 ## 📊 아키텍처 구조도
 
-![MCP Architecture Diagram](https://chat.openai.com/c/file-00000000f6d8622fb4fcfe3685cdf4e8)
+![MCP Architecture Diagram](![image](https://github.com/user-attachments/assets/1b004326-85e0-451e-a347-b72acb2c9a72))
 
 > ⬆️ SeaGOAT 내부에 MCP 구조를 통합한 아키텍처 흐름을 나타낸 다이어그램
 
