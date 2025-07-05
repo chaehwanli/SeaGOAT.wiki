@@ -59,3 +59,12 @@ classDiagram
     ContextBundle --> SearchEngine : provides contexts
     PluginAdapter --> ContextBundle : provides context bundle
 ```
+
+|구성 요소 | 설명 | 
+|-- | -- |
+|Context | 다양한 유형의 문맥을 추상화하는 기본 클래스 |
+|ContextBundle | 여러 개의 context를 묶어 검색 엔진에 전달 |
+|PluginAdapter | IDE/환경 플러그인이 제공하는 context 소스 |
+|SearchEngine | context-aware 검색을 처리하는 핵심 모듈 |
+|EmbeddingModel | 문장 또는 코드 조각을 벡터로 임베딩 |
+|VectorIndex | 벡터화된 context 정보를 저장하고 검색 |
