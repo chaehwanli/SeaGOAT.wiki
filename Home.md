@@ -1,6 +1,6 @@
 # SeaGOAT Extension Project (ENG)
 
-This project is based on the [SeaGOAT](https://github.com/sourcegraph/sea-goat) open-source repository and aims to extend it with the following features:
+This project is based on the [SeaGOAT](https://github.com/kantord/SeaGOAT) open-source repository and aims to extend it with the following features:
 
 ## Key Objectives
 
@@ -18,7 +18,7 @@ This project is based on the [SeaGOAT](https://github.com/sourcegraph/sea-goat) 
 
 # SeaGOAT 확장 과제 소개 (KOR)
 
-이 프로젝트는 [SeaGOAT](https://github.com/sourcegraph/sea-goat) 오픈소스 프로젝트를 기반으로 다음과 같은 기능 확장을 목표로 합니다:
+이 프로젝트는 [SeaGOAT](https://github.com/kantord/SeaGOAT) 오픈소스 프로젝트를 기반으로 다음과 같은 기능 확장을 목표로 합니다:
 
 ## 주요 목표
 
