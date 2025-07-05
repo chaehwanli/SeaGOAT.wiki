@@ -36,16 +36,16 @@ This project is based on the [SeaGOAT](https://github.com/kantord/SeaGOAT) open-
 
 # Context
 
-##[RoadMap](https://github.com/chaehwanli/SeaGOAT/wiki/roadmap)
+## [RoadMap](https://github.com/chaehwanli/SeaGOAT/wiki/roadmap)
 
-##[Features](https://github.com/chaehwanli/SeaGOAT/wiki/features)
+## [Features](https://github.com/chaehwanli/SeaGOAT/wiki/features)
 
-##[Getting Started](https://github.com/chaehwanli/SeaGOAT/wiki/getting-started)
+## [Getting Started](https://github.com/chaehwanli/SeaGOAT/wiki/getting-started)
 
-##[Architecture](https://github.com/chaehwanli/SeaGOAT/wiki/architecture)
+## [Architecture](https://github.com/chaehwanli/SeaGOAT/wiki/architecture)
 
-##[Dev Notes](https://github.com/chaehwanli/SeaGOAT/wiki/dev-notes)
+## [Dev Notes](https://github.com/chaehwanli/SeaGOAT/wiki/dev-notes)
 
-##[Release Notes](https://github.com/chaehwanli/SeaGOAT/wiki/release-notes)
+## [Release Notes](https://github.com/chaehwanli/SeaGOAT/wiki/release-notes)
 
-##[FAQ](https://github.com/chaehwanli/SeaGOAT/wiki/faq)
+## [FAQ](https://github.com/chaehwanli/SeaGOAT/wiki/faq)
