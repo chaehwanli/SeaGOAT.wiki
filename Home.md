@@ -34,3 +34,11 @@ This project is based on the [SeaGOAT](https://github.com/kantord/SeaGOAT) open-
 - 모든 진행 상황은 [Wiki 페이지](https://github.com/chaehwanli/SeaGOAT/wiki)에 기록  
 - 커뮤니티 피드백을 적극 수용하고 오픈소스 기여 방식으로 협업 예정  
 
+# Context
+##[RoadMap](https://github.com/chaehwanli/SeaGOAT/wiki/roadmap)
+##[Features](https://github.com/chaehwanli/SeaGOAT/wiki/features)
+##[Getting Started](https://github.com/chaehwanli/SeaGOAT/wiki/getting-started)
+##[Architecture](https://github.com/chaehwanli/SeaGOAT/wiki/architecture)
+##[Dev Notes](https://github.com/chaehwanli/SeaGOAT/wiki/dev-notes)
+##[Release Notes](https://github.com/chaehwanli/SeaGOAT/wiki/release-notes)
+##[FAQ](https://github.com/chaehwanli/SeaGOAT/wiki/faq)
