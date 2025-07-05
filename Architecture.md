@@ -74,8 +74,8 @@ SeaGOAT는 로컬 코드 기반의 context를 활용하여 LLM의 응답 정확�
 flowchart TD
   User[사용자]
   UI[VSCode Extension + Bilingual UI]
-  Controller[확장 컨트롤러(Localization / Plugin / Config)]
-  Agent[SeaGOAT Agent(LLM + Indexer)]
+  Controller[확장 컨트롤러 \n Localization / Plugin / Config]
+  Agent[SeaGOAT Agent \n LLM + Indexer]
   LLM[LLM API]
 
   User --> UI
