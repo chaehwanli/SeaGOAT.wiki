@@ -1,15 +1,36 @@
-# 시스템 구조 및 설계 문서
+# 시스템 구조 및 설계 (Architecture)
 
 ## 개요
-- 이 페이지는 ○○에 대해 설명합니다.
 
-## 목적
-- SeaGOAT 원본 구조 요약
-- 커스터마이징한 아키텍처 다이어그램
+본 문서는 [`SeaGOAT`](https://github.com/kantord/SeaGOAT) 원본 프로젝트의 아키텍처를 간단히 요약하고, 본 프로젝트에서 계획하고 있는 기능 확장을 반영한 커스터마이징 구조를 설명합니다.
 
-## 내용
-- 항목1
-- 항목2
-...
+---
+
+## SeaGOAT 원본 구조 요약
+
+### 목적
+
+SeaGOAT는 로컬 코드 기반의 context를 활용하여 LLM의 응답 정확도를 향상시키는 lightweight Git-aware code assistant입니다.
+
+### 주요 구성 요소
+
+| 구성 요소 | 설명 |
+|-----------|------|
+| `seagoat-agent` | 사용자의 로컬 저장소를 분석하고 LLM 프롬프트를 구성하는 핵심 모듈 |
+| `vscode-extension` | VSCode와 연동되는 UI 인터페이스 및 명령어 처리 |
+| `pyright` | Python 코드 분석을 위한 Type Checking 도구 (SeaGOAT 내부에서 사용) |
+| `local llm client` | LLM API와 통신하여 응답을 받아오는 비동기 HTTP 클라이언트 |
+| `code context engine` | 사용자 요청과 관련 있는 코드 snippet을 추출하여 prompt에 포함 |
+
+### 기본 동작 흐름
+
+```plaintext
+[User Prompt]
+     ↓
+[VSCode Extension]  ←→  [seagoat-agent]
+     ↓                       ↓
+[Code Context Engine] → [LLM API 호출]
+     ↓
+[Response 생성 및 반환]
 
 
