@@ -57,19 +57,19 @@ flowchart TD
   LLM[LLM Client]
 
   subgraph Extension_Controller
-    PL[Plugin Loader<br>(플러그인 동적 로딩)]
-    LM[Localization Manager<br>(다국어 처리)]
-    CD[Config Detector<br>(설정 자동화 처리)]
+    PL[Plugin Loader - 플러그인 동적 로딩]
+    LM[Localization Manager - 다국어 처리]
+    CD[Config Detector - 설정 자동화 처리]
   end
 
   subgraph Agent_Components
     IDX[코드 인덱싱]
     PROMPT[LLM Prompt 구성]
-    WIN[Windows/Linux 호환 처리]
+    WIN[Windows / Linux 호환 처리]
   end
 
   subgraph UI
-    UI1[한국어/영어 UI 출력]
+    UI1[한국어 / 영어 UI 출력]
     UI2[명령 전달]
   end
 
