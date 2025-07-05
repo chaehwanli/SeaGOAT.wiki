@@ -1,1 +1,1 @@
-# MCP(Multi Context Protocol) Architecure
+# MCP(Multi Context Protocol) Architecture
