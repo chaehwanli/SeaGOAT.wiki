@@ -43,3 +43,28 @@ SeaGOAT는 로컬 코드 기반의 context를 활용하여 LLM의 응답 정확�
 - Windows 호환성 강화: Windows에서도 개발 환경이 자연스럽게 작동하도록 개선
 - Plugin 타입 배포: 기능을 모듈화하여 선택적 사용 및 배포 용이성 확보
 - 설정 자동화: 프로젝트 구조 탐지 및 초기 세팅 자동 처리
+
+## 커스터마이징 아키텍처 개요
+확장 기능을 반영한 커스터마이징 아키텍처는 다음과 같이 구성됩니다:
+
+``` CSS
+사용자
+   │
+   ▼
+[VSCode Extension]
+   │  ├── 한국어/영어 UI 출력
+   │  └── 명령 전달
+   ▼
+[Extension Controller]
+   ├── Plugin Loader (플러그인 동적 로딩)
+   ├── Localization Manager (다국어 처리)
+   └── Config Detector (설정 자동화 처리)
+   ▼
+[SeaGOAT Agent]
+   ├── 코드 인덱싱
+   ├── LLM Prompt 구성
+   └── Windows/Linux 호환 처리
+   ▼
+[LLM Client]
+   └── OpenAI or Custom LLM API 호출
+```
