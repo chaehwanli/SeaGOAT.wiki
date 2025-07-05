@@ -16,6 +16,8 @@ This project is based on the [SeaGOAT](https://github.com/kantord/SeaGOAT) open-
 - All progress will be documented in the [Wiki page](https://github.com/chaehwanli/SeaGOAT/wiki)  
 - We plan to incorporate community feedback and collaborate in an open-source style  
 
+---
+
 # SeaGOAT 확장 과제 소개 (KOR)
 
 이 프로젝트는 [SeaGOAT](https://github.com/kantord/SeaGOAT) 오픈소스 프로젝트를 기반으로 다음과 같은 기능 확장을 목표로 합니다:
