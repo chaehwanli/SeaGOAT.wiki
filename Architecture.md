@@ -45,37 +45,56 @@ SeaGOAT는 로컬 코드 기반의 context를 활용하여 LLM의 응답 정확�
 - 설정 자동화: 프로젝트 구조 탐지 및 초기 세팅 자동 처리
 
 ## 커스터마이징 아키텍처 개요
-확장 기능을 반영한 커스터마이징 아키텍처는 다음과 같이 구성됩니다:
+확장 기능을 반영한 커스터마이징 아키텍처는 다음과 같이 구성됩니다
 
-``` CSS
-사용자
-   │
-   ▼
-[VSCode Extension]
-   │  ├── 한국어/영어 UI 출력
-   │  └── 명령 전달
-   ▼
-[Extension Controller]
-   ├── Plugin Loader (플러그인 동적 로딩)
-   ├── Localization Manager (다국어 처리)
-   └── Config Detector (설정 자동화 처리)
-   ▼
-[SeaGOAT Agent]
-   ├── 코드 인덱싱
-   ├── LLM Prompt 구성
-   └── Windows/Linux 호환 처리
-   ▼
-[LLM Client]
-   └── OpenAI or Custom LLM API 호출
+``` mermaid
+flowchart TD
+  U[사용자]
+
+  VSC[VSCode Extension]
+  EC[Extension Controller]
+  AG[SeaGOAT Agent]
+  LLM[LLM Client]
+
+  subgraph Extension_Controller
+    PL[Plugin Loader<br>(플러그인 동적 로딩)]
+    LM[Localization Manager<br>(다국어 처리)]
+    CD[Config Detector<br>(설정 자동화 처리)]
+  end
+
+  subgraph Agent_Components
+    IDX[코드 인덱싱]
+    PROMPT[LLM Prompt 구성]
+    WIN[Windows/Linux 호환 처리]
+  end
+
+  subgraph UI
+    UI1[한국어/영어 UI 출력]
+    UI2[명령 전달]
+  end
+
+  U --> VSC
+  VSC --> UI
+  VSC --> EC
+  EC --> PL
+  EC --> LM
+  EC --> CD
+  EC --> AG
+  AG --> IDX
+  AG --> PROMPT
+  AG --> WIN
+  AG --> LLM
+  LLM -->|"OpenAI 또는 Custom LLM 호출"| LLM
 ```
+
 
 ## 아키텍처 다이어그램
 ``` mermaid
 flowchart TD
   User[사용자]
   UI[VSCode Extension + Bilingual UI]
-  Controller[확장 컨트롤러 \n Localization / Plugin / Config]
-  Agent[SeaGOAT Agent \n LLM + Indexer]
+  Controller[확장 컨트롤러 Localization / Plugin / Config]
+  Agent[SeaGOAT Agent LLM + Indexer]
   LLM[LLM API]
 
   User --> UI
@@ -85,25 +104,25 @@ flowchart TD
 ```
 
 ## 핵심 확장 구성 요소 설명
-- 1. Localization Manager
+  1. Localization Manager
 다국어 지원을 위한 메시지 처리 모듈
 언어 리소스를 JSON/YAML 등으로 정의
 UI 출력 시 선택 언어에 맞춰 표시
 
-- 2. Bilingual UI
+  2. Bilingual UI
 영어/한국어 전환 또는 병렬 출력 모드 지원
 사용자 설정에 따라 언어 모드 선택 가능
 
-- 3. Plugin Loader
+  3. Plugin Loader
 새로운 기능을 독립 모듈로 추가 가능하게 함
 예: 사용자 프롬프트 전처리, 분석기 추가 등
 
-- 4. Config Detector
+  4. Config Detector
 사용자의 프로젝트 구조를 스캔
 .git, requirements.txt, package.json 등 감지
 자동으로 index 대상 지정 및 설정 적용
 
-- 5. Windows 지원 모듈
+  5. Windows 지원 모듈
 경로 구문, 파일 퍼미션, background 실행 처리 개선
 Windows 10 이상에서 에이전트가 안정적으로 실행되도록 조정
 
