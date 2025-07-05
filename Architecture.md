@@ -24,15 +24,13 @@ SeaGOAT는 로컬 코드 기반의 context를 활용하여 LLM의 응답 정확�
 
 ### 기본 동작 흐름
 
-```plaintext
-[User Prompt]
-     ↓
-[VSCode Extension]  ←→  [seagoat-agent]
-     ↓                       ↓
-[Code Context Engine] → [LLM API 호출]
-     ↓
-[Response 생성 및 반환]
-
+``` mermaid
+graph LR
+UP[User Prompt] --> VSCE[VSCode Extension]
+VSCE <--> SGA[seagoat-agent]
+VSCE --> CCE[Code Context Engine]
+SGA --> LLMAPI[LLM API 호출]
+CCE --> RCR[Response 생성  <br> 및 반환]
 ```
 
 ## 확장 목표 요약
@@ -57,19 +55,19 @@ flowchart TD
   LLM[LLM Client]
 
   subgraph Extension_Controller
-    PL[Plugin Loader - 플러그인 동적 로딩]
-    LM[Localization Manager - 다국어 처리]
-    CD[Config Detector - 설정 자동화 처리]
+    PL[Plugin Loader <br> 플러그인 동적 로딩]
+    LM[Localization Manager <br> 다국어 처리]
+    CD[Config Detector <br> 설정 자동화 처리]
   end
 
   subgraph Agent_Components
     IDX[코드 인덱싱]
     PROMPT[LLM Prompt 구성]
-    WIN[Windows / Linux 호환 처리]
+    WIN[Windows / <br>  Linux 호환 처리]
   end
 
   subgraph UI
-    UI1[한국어 / 영어 UI 출력]
+    UI1[한국어 /  <br> 영어 UI 출력]
     UI2[명령 전달]
   end
 
@@ -84,7 +82,7 @@ flowchart TD
   AG --> PROMPT
   AG --> WIN
   AG --> LLM
-  LLM --> |"OpenAI 또는 Custom LLM 호출"| LLM
+  LLM --> |"OpenAI 또는  <br> Custom LLM 호출"| LLM
 ```
 
 
@@ -92,9 +90,9 @@ flowchart TD
 ``` mermaid
 flowchart TD
   User[사용자]
-  UI[VSCode Extension , Bilingual UI]
-  Controller[extension controller - Localization / Plugin / Config]
-  Agent[SeaGOAT Agent LLM , Indexer]
+  UI[VSCode Extension  <br> + Bilingual UI]
+  Controller[extension controller  <br>  Localization /  <br> Plugin / Config]
+  Agent[SeaGOAT Agent LLM  <br> + Indexer]
   LLM[LLM API]
 
   User --> UI
@@ -137,4 +135,5 @@ UI 출력 시 선택 언어에 맞춰 표시
 경로 구문, 파일 퍼미션, background 실행 처리 개선
 
 Windows 10 이상에서 에이전트가 안정적으로 실행되도록 조정
+
 
