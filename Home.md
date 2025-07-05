@@ -53,3 +53,5 @@ This project is based on the [SeaGOAT](https://github.com/kantord/SeaGOAT) open-
 ## [Release Notes](https://github.com/chaehwanli/SeaGOAT/wiki/release-notes)
 
 ## [FAQ](https://github.com/chaehwanli/SeaGOAT/wiki/faq)
+
+## [Phase2](https://github.com/chaehwanli/SeaGOAT/wiki/Phase2)
