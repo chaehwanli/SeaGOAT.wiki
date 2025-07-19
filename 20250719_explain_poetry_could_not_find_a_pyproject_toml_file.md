@@ -3,18 +3,21 @@ The error "Poetry could not find a pyproject.toml file" in Poetry means Poetry c
 Here's a more detailed breakdown:
 
 1. Understanding the Issue:
-pyproject.toml is the central configuration file for Poetry projects. It holds information about your project, dependencies, and build settings.
-Poetry relies on this file to manage your project's environment, dependencies, and build processes.
-If Poetry can't find it, it means you're likely trying to run a Poetry command in a directory that isn't recognized as a Poetry project, or the file is missing. 
+pyproject.toml is the central configuration file for Poetry projects. 
+- It holds information about your project, dependencies, and build settings.
+- Poetry relies on this file to manage your project's environment, dependencies, and build processes.
+- If Poetry can't find it, it means you're likely trying to run a Poetry command in a directory that isn't recognized as a Poetry project, or the file is missing. 
 
 2. Solutions:
 If you don't have a pyproject.toml:
-Navigate to your project's root directory in the terminal. 
-Run the command poetry init. 
-Follow the prompts to create a basic pyproject.toml file, including your project name, version, and dependencies. 
+- Navigate to your project's root directory in the terminal. 
+- Run the command poetry init. 
+- Follow the prompts to create a basic pyproject.toml file, including your project name, version, and dependencies. 
+
 If the file is in a different location:
-Poetry 1.3 and later versions support the -C or --directory flag to specify the project's root directory. For example: poetry -C /path/to/your/project install. 
-Alternatively, you can navigate to the directory containing the pyproject.toml file before running any Poetry commands. 
+- Poetry 1.3 and later versions support the -C or --directory flag to specify the project's root directory. 
+  For example: poetry -C /path/to/your/project install. 
+- Alternatively, you can navigate to the directory containing the pyproject.toml file before running any Poetry commands. 
 
 3. Example:
 Let's say your project is structured like this: 
