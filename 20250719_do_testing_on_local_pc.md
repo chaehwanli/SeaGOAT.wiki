@@ -264,3 +264,4 @@ Successfully installed backports.tarfile-1.2.0 build-1.2.2.post1 cachecontrol-0.
 
 Poetry could not find a pyproject.toml file in C:\WINDOWS\system32 or its parents
 ```
+[poetry could not find a pyproject.toml file 에러 설명](20250719_explain_poetry_could_not_find_a_pyproject_toml_file)
