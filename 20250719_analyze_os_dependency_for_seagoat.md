@@ -1,11 +1,6 @@
-Search files...
-Search files...
-Ran tool
-Ran tool
-Ran tool
-Ran tool
-Ran tool
-코드 분석 결과, SeaGOAT은 pure Python으로 작성되어 있지만, OS 의존성이 있는 부분이 존재합니다. 주요 내용을 정리하면 다음과 같습니다:
+코드 분석 결과, SeaGOAT은 pure Python으로 작성되어 있지만, OS 의존성이 있는 부분이 존재합니다. 주요 내용을 정리하면 다음과 같습니다
+
+By Cursor AI
 
 ---
 
