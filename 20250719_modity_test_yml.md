@@ -1,5 +1,7 @@
 path: SeaGOAT\.github\workflows\test.yml
 
+windows-latest 를 matrix.os 에 추가한다.
+
 ``` xml
     os: [ubuntu-latest, windows-latest]
 ```
