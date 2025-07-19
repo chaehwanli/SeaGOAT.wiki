@@ -257,3 +257,10 @@ Successfully installed backports.tarfile-1.2.0 build-1.2.2.post1 cachecontrol-0.
 [notice] A new release of pip is available: 24.3.1 -> 25.1.1
 [notice] To update, run: python.exe -m pip install --upgrade pip
 ```
+---
+## poetry 의존성 설치
+```
+ poetry install --no-interaction --no-root
+
+Poetry could not find a pyproject.toml file in C:\WINDOWS\system32 or its parents
+```
