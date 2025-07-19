@@ -30,5 +30,5 @@ my_project/
 You would navigate to the my_project directory (where pyproject.toml is located) before running any poetry commands, like poetry install or poetry shell. 
 
 4. Additional Tips:
-If you're using an IDE like IntelliJ or PyCharm, you may need to configure the project interpreter to use Poetry's virtual environment. 
-If you're still having trouble, ensure that you have the latest version of Poetry installed. You can update it using poetry self update. 
+- If you're using an IDE like IntelliJ or PyCharm, you may need to configure the project interpreter to use Poetry's virtual environment. 
+- If you're still having trouble, ensure that you have the latest version of Poetry installed. You can update it using poetry self update. 
