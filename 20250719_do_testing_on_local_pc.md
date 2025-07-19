@@ -27,3 +27,55 @@
 
 - [ ] 로컬 Windows에서 ripgrep, Python, Poetry, 의존성 설치 및 테스트 실행
 - [ ] 문제 발생 시 코드 수정 및 재테스트
+
+---
+```
+choco install ripgrep
+Chocolatey v0.10.15
+Chocolatey detected you are not running from an elevated command shell
+ (cmd/powershell).
+
+ You may experience errors - many functions/packages
+ require admin rights. Only advanced users should run choco w/out an
+ elevated shell. When you open the command shell, you should ensure
+ that you do so with "Run as Administrator" selected. If you are
+ attempting to use Chocolatey in a non-administrator setting, you
+ must select a different location other than the default install
+ location. See
+ https://chocolatey.org/install#non-administrative-install for details.
+
+
+ Do you want to continue?([Y]es/[N]o): Y
+
+Installing the following packages:
+ripgrep
+By installing you accept licenses for the packages.
+Progress: Downloading ripgrep 14.1.0... 100%
+ripgrep not installed. An error occurred during installation:
+ 'C:\ProgramData\chocolatey\lib\ripgrep\legal' 경로에 대한 액세스가 거부되었습니다.
+ripgrep package files install completed. Performing other installation steps.
+The install of ripgrep was NOT successful.
+ripgrep not installed. An error occurred during installation:
+ 'C:\ProgramData\chocolatey\lib\ripgrep\legal' 경로에 대한 액세스가 거부되었습니다.
+This is try 1/3. Retrying after 300 milliseconds.
+ Error converted to warning:
+ 'C:\ProgramData\chocolatey\lib-bad' 경로에 대한 액세스가 거부되었습니다.
+This is try 2/3. Retrying after 400 milliseconds.
+ Error converted to warning:
+ 'C:\ProgramData\chocolatey\lib-bad' 경로에 대한 액세스가 거부되었습니다.
+Maximum tries of 3 reached. Throwing error.
+Cannot create directory "C:\ProgramData\chocolatey\lib-bad". Error was:
+System.UnauthorizedAccessException: 'C:\ProgramData\chocolatey\lib-bad' 경로에 대한 액세스가 거부되었습니다.
+   위치: System.IO.__Error.WinIOError(Int32 errorCode, String maybeFullPath)
+   위치: System.IO.Directory.InternalCreateDirectory(String fullPath, String path, Object dirSecurityObj, Boolean checkHost)
+   위치: System.IO.Directory.InternalCreateDirectoryHelper(String path, Boolean checkHost)
+   위치: chocolatey.infrastructure.filesystem.DotNetFileSystem.<>c__DisplayClass64.<create_directory>b__63()
+   위치: chocolatey.infrastructure.tolerance.FaultTolerance.<>c__DisplayClass1.<retry>b__0()
+   위치: chocolatey.infrastructure.tolerance.FaultTolerance.retry[T](Int32 numberOfTries, Func`1 function, Int32 waitDurationMilliseconds, Int32 increaseRetryByMilliseconds, Boolean isSilent)
+   위치: chocolatey.infrastructure.filesystem.DotNetFileSystem.create_directory(String directoryPath)
+   위치: chocolatey.infrastructure.filesystem.DotNetFileSystem.create_directory_if_not_exists(String directoryPath, Boolean ignoreError)
+
+Chocolatey installed 0/0 packages.
+ See the log for details (C:\ProgramData\chocolatey\logs\chocolatey.log).
+'C:\ProgramData\chocolatey\lib-bad' 경로에 대한 액세스가 거부되었습니다.
+```
