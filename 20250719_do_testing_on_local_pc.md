@@ -29,6 +29,7 @@
 - [ ] 문제 발생 시 코드 수정 및 재테스트
 
 ---
+## install ripgrep
 ```
 choco install ripgrep
 Chocolatey v0.10.15
@@ -104,4 +105,155 @@ ripgrep installed to C:\ProgramData\chocolatey\lib\ripgrep\tools
 
 Chocolatey installed 1/1 packages.
  See the log for details (C:\ProgramData\chocolatey\logs\chocolatey.log).
+```
+---
+## install poetry
+```
+pip install poetry
+WARNING: Ignoring invalid distribution -ip (c:\python39\lib\site-packages)
+Collecting poetry
+  Downloading poetry-2.1.3-py3-none-any.whl.metadata (7.1 kB)
+Collecting build<2.0.0,>=1.2.1 (from poetry)
+  Downloading build-1.2.2.post1-py3-none-any.whl.metadata (6.5 kB)
+Collecting cachecontrol<0.15.0,>=0.14.0 (from cachecontrol[filecache]<0.15.0,>=0.14.0->poetry)
+  Downloading cachecontrol-0.14.3-py3-none-any.whl.metadata (3.1 kB)
+Collecting cleo<3.0.0,>=2.1.0 (from poetry)
+  Downloading cleo-2.1.0-py3-none-any.whl.metadata (12 kB)
+Collecting dulwich<0.23.0,>=0.22.6 (from poetry)
+  Downloading dulwich-0.22.8-cp39-cp39-win_amd64.whl.metadata (5.1 kB)
+Collecting fastjsonschema<3.0.0,>=2.18.0 (from poetry)
+  Downloading fastjsonschema-2.21.1-py3-none-any.whl.metadata (2.2 kB)
+Collecting findpython<0.7.0,>=0.6.2 (from poetry)
+  Downloading findpython-0.6.3-py3-none-any.whl.metadata (5.3 kB)
+Requirement already satisfied: importlib-metadata<8.7,>=4.4 in c:\users\chaeh\appdata\roaming\python\python39\site-packages (from poetry) (6.0.0)
+Collecting installer<0.8.0,>=0.7.0 (from poetry)
+  Downloading installer-0.7.0-py3-none-any.whl.metadata (936 bytes)
+Collecting keyring<26.0.0,>=25.1.0 (from poetry)
+  Downloading keyring-25.6.0-py3-none-any.whl.metadata (20 kB)
+Collecting packaging>=24.0 (from poetry)
+  Downloading packaging-25.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting pbs-installer<2026.0.0,>=2025.1.6 (from pbs-installer[download,install]<2026.0.0,>=2025.1.6->poetry)
+  Downloading pbs_installer-2025.7.12-py3-none-any.whl.metadata (991 bytes)
+Collecting pkginfo<2.0,>=1.12 (from poetry)
+  Downloading pkginfo-1.12.1.2-py3-none-any.whl.metadata (13 kB)
+Requirement already satisfied: platformdirs<5,>=3.0.0 in c:\users\chaeh\appdata\roaming\python\python39\site-packages (from poetry) (3.0.0)
+Collecting poetry-core==2.1.3 (from poetry)
+  Downloading poetry_core-2.1.3-py3-none-any.whl.metadata (3.5 kB)
+Collecting pyproject-hooks<2.0.0,>=1.0.0 (from poetry)
+  Downloading pyproject_hooks-1.2.0-py3-none-any.whl.metadata (1.3 kB)
+Requirement already satisfied: requests<3.0,>=2.26 in c:\python39\lib\site-packages (from poetry) (2.31.0)
+Collecting requests-toolbelt<2.0.0,>=1.0.0 (from poetry)
+  Downloading requests_toolbelt-1.0.0-py2.py3-none-any.whl.metadata (14 kB)
+Collecting shellingham<2.0,>=1.5 (from poetry)
+  Downloading shellingham-1.5.4-py2.py3-none-any.whl.metadata (3.5 kB)
+Collecting tomli<3.0.0,>=2.0.1 (from poetry)
+  Downloading tomli-2.2.1-py3-none-any.whl.metadata (10 kB)
+Collecting tomlkit<1.0.0,>=0.11.4 (from poetry)
+  Downloading tomlkit-0.13.3-py3-none-any.whl.metadata (2.8 kB)
+Collecting trove-classifiers>=2022.5.19 (from poetry)
+  Downloading trove_classifiers-2025.5.9.12-py3-none-any.whl.metadata (2.3 kB)
+Collecting virtualenv<21.0.0,>=20.26.6 (from poetry)
+  Downloading virtualenv-20.31.2-py3-none-any.whl.metadata (4.5 kB)
+Requirement already satisfied: colorama in c:\users\chaeh\appdata\roaming\python\python39\site-packages (from build<2.0.0,>=1.2.1->poetry) (0.4.6)
+Collecting msgpack<2.0.0,>=0.5.2 (from cachecontrol<0.15.0,>=0.14.0->cachecontrol[filecache]<0.15.0,>=0.14.0->poetry)
+  Downloading msgpack-1.1.1-cp39-cp39-win_amd64.whl.metadata (8.6 kB)
+Collecting filelock>=3.8.0 (from cachecontrol[filecache]<0.15.0,>=0.14.0->poetry)
+  Downloading filelock-3.18.0-py3-none-any.whl.metadata (2.9 kB)
+Collecting crashtest<0.5.0,>=0.4.1 (from cleo<3.0.0,>=2.1.0->poetry)
+  Downloading crashtest-0.4.1-py3-none-any.whl.metadata (1.1 kB)
+Collecting rapidfuzz<4.0.0,>=3.0.0 (from cleo<3.0.0,>=2.1.0->poetry)
+  Downloading rapidfuzz-3.13.0-cp39-cp39-win_amd64.whl.metadata (12 kB)
+Requirement already satisfied: urllib3>=1.25 in c:\python39\lib\site-packages (from dulwich<0.23.0,>=0.22.6->poetry) (1.26.14)
+Requirement already satisfied: zipp>=0.5 in c:\users\chaeh\appdata\roaming\python\python39\site-packages (from importlib-metadata<8.7,>=4.4->poetry) (3.15.0)
+Collecting pywin32-ctypes>=0.2.0 (from keyring<26.0.0,>=25.1.0->poetry)
+  Downloading pywin32_ctypes-0.2.3-py3-none-any.whl.metadata (3.9 kB)
+Collecting jaraco.classes (from keyring<26.0.0,>=25.1.0->poetry)
+  Downloading jaraco.classes-3.4.0-py3-none-any.whl.metadata (2.6 kB)
+Collecting jaraco.functools (from keyring<26.0.0,>=25.1.0->poetry)
+  Downloading jaraco_functools-4.2.1-py3-none-any.whl.metadata (2.9 kB)
+Collecting jaraco.context (from keyring<26.0.0,>=25.1.0->poetry)
+  Downloading jaraco.context-6.0.1-py3-none-any.whl.metadata (4.1 kB)
+Collecting httpx<1,>=0.27.0 (from pbs-installer[download,install]<2026.0.0,>=2025.1.6->poetry)
+  Downloading httpx-0.28.1-py3-none-any.whl.metadata (7.1 kB)
+Collecting zstandard>=0.21.0 (from pbs-installer[download,install]<2026.0.0,>=2025.1.6->poetry)
+  Downloading zstandard-0.23.0-cp39-cp39-win_amd64.whl.metadata (3.0 kB)
+Requirement already satisfied: charset-normalizer<4,>=2 in c:\python39\lib\site-packages (from requests<3.0,>=2.26->poetry) (3.2.0)
+Requirement already satisfied: idna<4,>=2.5 in c:\python39\lib\site-packages (from requests<3.0,>=2.26->poetry) (3.4)
+Requirement already satisfied: certifi>=2017.4.17 in c:\python39\lib\site-packages (from requests<3.0,>=2.26->poetry) (2022.12.7)
+Collecting distlib<1,>=0.3.7 (from virtualenv<21.0.0,>=20.26.6->poetry)
+  Downloading distlib-0.4.0-py2.py3-none-any.whl.metadata (5.2 kB)
+Collecting platformdirs<5,>=3.0.0 (from poetry)
+  Downloading platformdirs-4.3.8-py3-none-any.whl.metadata (12 kB)
+Requirement already satisfied: anyio in c:\users\chaeh\appdata\roaming\python\python39\site-packages (from httpx<1,>=0.27.0->pbs-installer[download,install]<2026.0.0,>=2025.1.6->poetry) (3.6.2)
+Collecting httpcore==1.* (from httpx<1,>=0.27.0->pbs-installer[download,install]<2026.0.0,>=2025.1.6->poetry)
+  Downloading httpcore-1.0.9-py3-none-any.whl.metadata (21 kB)
+Collecting h11>=0.16 (from httpcore==1.*->httpx<1,>=0.27.0->pbs-installer[download,install]<2026.0.0,>=2025.1.6->poetry)
+  Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+Collecting more-itertools (from jaraco.classes->keyring<26.0.0,>=25.1.0->poetry)
+  Downloading more_itertools-10.7.0-py3-none-any.whl.metadata (37 kB)
+Collecting backports.tarfile (from jaraco.context->keyring<26.0.0,>=25.1.0->poetry)
+  Downloading backports.tarfile-1.2.0-py3-none-any.whl.metadata (2.0 kB)
+Requirement already satisfied: sniffio>=1.1 in c:\python39\lib\site-packages (from anyio->httpx<1,>=0.27.0->pbs-installer[download,install]<2026.0.0,>=2025.1.6->poetry) (1.3.0)
+Downloading poetry-2.1.3-py3-none-any.whl (278 kB)
+Downloading poetry_core-2.1.3-py3-none-any.whl (332 kB)
+Downloading build-1.2.2.post1-py3-none-any.whl (22 kB)
+Downloading cachecontrol-0.14.3-py3-none-any.whl (21 kB)
+Downloading cleo-2.1.0-py3-none-any.whl (78 kB)
+Downloading dulwich-0.22.8-cp39-cp39-win_amd64.whl (610 kB)
+   ---------------------------------------- 610.3/610.3 kB 21.8 MB/s eta 0:00:00
+Downloading fastjsonschema-2.21.1-py3-none-any.whl (23 kB)
+Downloading findpython-0.6.3-py3-none-any.whl (20 kB)
+Downloading installer-0.7.0-py3-none-any.whl (453 kB)
+Downloading keyring-25.6.0-py3-none-any.whl (39 kB)
+Downloading packaging-25.0-py3-none-any.whl (66 kB)
+Downloading pbs_installer-2025.7.12-py3-none-any.whl (59 kB)
+Downloading pkginfo-1.12.1.2-py3-none-any.whl (32 kB)
+Downloading pyproject_hooks-1.2.0-py3-none-any.whl (10 kB)
+Downloading requests_toolbelt-1.0.0-py2.py3-none-any.whl (54 kB)
+Downloading shellingham-1.5.4-py2.py3-none-any.whl (9.8 kB)
+Downloading tomli-2.2.1-py3-none-any.whl (14 kB)
+Downloading tomlkit-0.13.3-py3-none-any.whl (38 kB)
+Downloading trove_classifiers-2025.5.9.12-py3-none-any.whl (14 kB)
+Downloading virtualenv-20.31.2-py3-none-any.whl (6.1 MB)
+   ---------------------------------------- 6.1/6.1 MB 14.2 MB/s eta 0:00:00
+Downloading platformdirs-4.3.8-py3-none-any.whl (18 kB)
+Downloading crashtest-0.4.1-py3-none-any.whl (7.6 kB)
+Downloading distlib-0.4.0-py2.py3-none-any.whl (469 kB)
+Downloading filelock-3.18.0-py3-none-any.whl (16 kB)
+Downloading httpx-0.28.1-py3-none-any.whl (73 kB)
+Downloading httpcore-1.0.9-py3-none-any.whl (78 kB)
+Downloading msgpack-1.1.1-cp39-cp39-win_amd64.whl (71 kB)
+Downloading pywin32_ctypes-0.2.3-py3-none-any.whl (30 kB)
+Downloading rapidfuzz-3.13.0-cp39-cp39-win_amd64.whl (1.6 MB)
+   ---------------------------------------- 1.6/1.6 MB 14.7 MB/s eta 0:00:00
+Downloading zstandard-0.23.0-cp39-cp39-win_amd64.whl (495 kB)
+Downloading jaraco.classes-3.4.0-py3-none-any.whl (6.8 kB)
+Downloading jaraco.context-6.0.1-py3-none-any.whl (6.8 kB)
+Downloading jaraco_functools-4.2.1-py3-none-any.whl (10 kB)
+Downloading backports.tarfile-1.2.0-py3-none-any.whl (30 kB)
+Downloading more_itertools-10.7.0-py3-none-any.whl (65 kB)
+Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+WARNING: Ignoring invalid distribution -ip (c:\python39\lib\site-packages)
+Installing collected packages: trove-classifiers, fastjsonschema, distlib, zstandard, tomlkit, tomli, shellingham, rapidfuzz, pywin32-ctypes, pyproject-hooks, poetry-core, platformdirs, pkginfo, pbs-installer, packaging, msgpack, more-itertools, installer, h11, filelock, dulwich, crashtest, backports.tarfile, virtualenv, requests-toolbelt, jaraco.functools, jaraco.context, jaraco.classes, httpcore, findpython, cleo, cachecontrol, build, keyring, httpx, poetry
+  Attempting uninstall: fastjsonschema
+    Found existing installation: fastjsonschema 2.16.3
+    Uninstalling fastjsonschema-2.16.3:
+      Successfully uninstalled fastjsonschema-2.16.3
+  Attempting uninstall: platformdirs
+    Found existing installation: platformdirs 3.0.0
+    Uninstalling platformdirs-3.0.0:
+      Successfully uninstalled platformdirs-3.0.0
+  Attempting uninstall: packaging
+    Found existing installation: packaging 23.0
+    Uninstalling packaging-23.0:
+      Successfully uninstalled packaging-23.0
+  Attempting uninstall: h11
+    Found existing installation: h11 0.14.0
+    Uninstalling h11-0.14.0:
+      Successfully uninstalled h11-0.14.0
+WARNING: Ignoring invalid distribution -ip (c:\python39\lib\site-packages)
+Successfully installed backports.tarfile-1.2.0 build-1.2.2.post1 cachecontrol-0.14.3 cleo-2.1.0 crashtest-0.4.1 distlib-0.4.0 dulwich-0.22.8 fastjsonschema-2.21.1 filelock-3.18.0 findpython-0.6.3 h11-0.16.0 httpcore-1.0.9 httpx-0.28.1 installer-0.7.0 jaraco.classes-3.4.0 jaraco.context-6.0.1 jaraco.functools-4.2.1 keyring-25.6.0 more-itertools-10.7.0 msgpack-1.1.1 packaging-25.0 pbs-installer-2025.7.12 pkginfo-1.12.1.2 platformdirs-4.3.8 poetry-2.1.3 poetry-core-2.1.3 pyproject-hooks-1.2.0 pywin32-ctypes-0.2.3 rapidfuzz-3.13.0 requests-toolbelt-1.0.0 shellingham-1.5.4 tomli-2.2.1 tomlkit-0.13.3 trove-classifiers-2025.5.9.12 virtualenv-20.31.2 zstandard-0.23.0
+
+[notice] A new release of pip is available: 24.3.1 -> 25.1.1
+[notice] To update, run: python.exe -m pip install --upgrade pip
 ```
