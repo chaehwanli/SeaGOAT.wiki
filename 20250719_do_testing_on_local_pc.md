@@ -2,6 +2,9 @@
 
 1. **Windows에서 ripgrep, Python, Poetry 설치**
    - ripgrep: [공식 릴리즈](https://github.com/BurntSushi/ripgrep/releases) 또는 choco 사용
+   ``` bash
+   choco install ripgrep
+   ```
    - Python: [python.org](https://www.python.org/downloads/windows/)
    - Poetry: `pip install poetry` 또는 [공식 가이드](https://python-poetry.org/docs/#installation)
 
