@@ -79,3 +79,29 @@ Chocolatey installed 0/0 packages.
  See the log for details (C:\ProgramData\chocolatey\logs\chocolatey.log).
 'C:\ProgramData\chocolatey\lib-bad' 경로에 대한 액세스가 거부되었습니다.
 ```
+powershell (or cmd) 를 admin 권한으로 실행
+```
+ choco install ripgrep
+Chocolatey v0.10.15
+Installing the following packages:
+ripgrep
+By installing you accept licenses for the packages.
+
+ripgrep v14.1.0 [Approved]
+ripgrep package files install completed. Performing other installation steps.
+The package ripgrep wants to run 'chocolateyinstall.ps1'.
+Note: If you don't run this script, the installation will fail.
+Note: To confirm automatically next time, use '-y' or consider:
+choco feature enable -n allowGlobalConfirmation
+Do you want to run the script?([Y]es/[A]ll - yes to all/[N]o/[P]rint): Y
+
+Extracting 64-bit C:\ProgramData\chocolatey\lib\ripgrep\tools\ripgrep-14.1.0-x86_64-pc-windows-msvc.zip to C:\ProgramData\chocolatey\lib\ripgrep\tools...
+C:\ProgramData\chocolatey\lib\ripgrep\tools
+ripgrep installed to C:\ProgramData\chocolatey\lib\ripgrep\tools
+ ShimGen has successfully created a shim for rg.exe
+ The install of ripgrep was successful.
+  Software installed to 'C:\ProgramData\chocolatey\lib\ripgrep\tools'
+
+Chocolatey installed 1/1 packages.
+ See the log for details (C:\ProgramData\chocolatey\logs\chocolatey.log).
+```
