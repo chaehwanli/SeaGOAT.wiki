@@ -23,6 +23,7 @@ SeaGOAT을 Windows에서 제대로 동작하게 하려면 아래와 같은 작�
      - [SeaGOAT이 pure Python이고 OS 의존성](20250719_analyze_os_dependency_for_seagoat)이 적다면 생략할 수도 있습니다.
 
 2. **Windows용 CI 테스트 통과 확인**
+   - [SeaGOAT\.github\workflows\test.yml 설명](20250719_explain_test.yml)
    - GitHub Actions에서 Windows 환경(예: windows-latest runner)에서 테스트가 모두 통과하는지 확인해야 합니다.
    - 만약 실패하는 테스트가 있다면, Windows 특이점(경로 구분자, 권한, 인코딩 등)을 수정해야 합니다.
    - pyproject.toml, requirements.txt 등 의존성 파일이 Windows에서도 문제없이 동작하는지 확인합니다.
