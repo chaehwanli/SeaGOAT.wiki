@@ -62,3 +62,5 @@ on:
 4. 실행 결과는 Actions 탭에서 확인.
 
 ---
+
+<img width="1655" height="882" alt="image" src="https://github.com/user-attachments/assets/c5732214-75f8-4640-b1c4-03785fdff8d5" />
