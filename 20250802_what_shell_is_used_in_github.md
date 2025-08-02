@@ -1,7 +1,15 @@
-
-#
-<img width="1374" height="645" alt="image" src="https://github.com/user-attachments/assets/c141b1d8-924f-4619-b543-1e3b9bfb3317" />
 # what windows shell is used in github action (ask to github copilot)
+
+[Copilot](https://docs.github.com/en/copilot/responsible-use-of-github-copilot-features/responsible-use-of-github-copilot-chat-in-githubcom) uses AI. Check for mistakes.
+By default, GitHub Actions uses PowerShell on Windows runners. If you want to explicitly use CMD, you can specify it with the shell key in your workflow step.
+
+Example for CMD:
+
+``` bash
+- run: echo "This step runs in CMD on Windows explicitly"
+  shell: cmd
+```
+For more details, see: https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions#using-a-specific-shell
 
 <img width="1374" height="645" alt="image" src="https://github.com/user-attachments/assets/c141b1d8-924f-4619-b543-1e3b9bfb3317" />
 
