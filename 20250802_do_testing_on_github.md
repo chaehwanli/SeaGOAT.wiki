@@ -19,7 +19,7 @@
   - mistyping error
 <img width="1464" height="571" alt="image" src="https://github.com/user-attachments/assets/04198a2c-7ea0-4c82-bab0-8618a6ce313b" />
 
-  - 환경 변수 지정(bash 와 powershell 차이점)
+  - 환경 변수 지정(bash 와 powershell 차이점 - [powershell vs cmd - 어떤 shell을 사용할까](20250802_what_shell_is_used_in_github)
 <img width="893" height="262" alt="image" src="https://github.com/user-attachments/assets/0ea8dc4d-c385-4fa7-8c9c-fa03f18f5bf6" />
 
   - process kill 방법(linux 와 windows 차이점)
