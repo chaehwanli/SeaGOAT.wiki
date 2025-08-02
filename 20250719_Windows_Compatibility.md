@@ -39,6 +39,7 @@ SeaGOAT을 Windows에서 제대로 동작하게 하려면 아래와 같은 작�
 ### 요약 체크리스트
 
 - [ ] GitHub Actions에 WSL 테스트 워크플로우 추가 (필요시)
-- [ ] [GitHub Actions에 Windows 테스트 워크플로우 추가 및 통과 확인](20250719_modity_test_yml)
+- [ ] [GitHub Actions에 Windows 테스트 워크플로우 추가](20250719_modity_test_yml)
 - [ ] [Windows 환경에서 직접 설치 및 주요 기능 수동 테스트](20250719_do_testing_on_local_pc)
+- [ ] [GitHub Actions에 Windows 테스트 워크플로우 동작 확인](20250802_do_testing_on_github_pc)
 - [ ] Windows 관련 설치/사용법 문서화
