@@ -34,6 +34,71 @@
    poetry run pytest . -vvs --timeout=300 --cov seagoat --cov-report=xml
    ```
 
+   ``` sh
+C:\GitHubRepo\ch_seagoat\SeaGOAT>poetry run pytest . -vvs --timeout=300 --cov seagoat --cov-report=xml
+Test session starts (platform: win32, Python 3.13.5, pytest 8.4.1, pytest-sugar 1.0.0)
+cachedir: .pytest_cache
+rootdir: C:\GitHubRepo\ch_seagoat\SeaGOAT
+configfile: pyproject.toml
+plugins: anyio-4.8.0, asyncio-1.1.0, clarity-1.0.1, cov-6.2.1, fast-first-1.0.5, leaks-0.3.1, mock-3.14.1, profiling-1.8.1, sugar-1.0.0, testmon-2.1.3, timeout-2.4.0, syrupy-4.9.1
+asyncio: mode=Mode.STRICT, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+timeout: 300.0s
+timeout method: thread
+timeout func_only: False
+collected 200 items                                                                                                         
+C:\Users\chaeh\.cache\chroma\onnx_models\all-MiniLM-L6-v2\onnx.tar.gz: 100%|██████████| 79.3M/79.3M [01:06<00:00, 1.26MiB/s]
+Analyzing source code: 7it [01:13, 10.52s/it]MiniLM-L6-v2\onnx.tar.gz: 100%|█████████▉| 79.3M/79.3M [01:06<00:00, 1.38MiB/s]
+
+
+―――――――――――――――――――――――――――――――――――――――――― test_gets_data_using_vector_embeddings ―――――――――――――――――――――――――――――――――――――――――― 
+
+repo = <tests.conftest.MockRepo 'C:\\Users\\chaeh\\AppData\\Local\\Temp\\tmpmv9u162d\\.git'>
+snapshot = list([
+  dict({
+    'blocks': list([
+      dict({
+        'lineTypeCount': dict({
+          'result': 2,
+        }),
+ ...0000002,
+      }),
+    ]),
+    'fullPath': '/path/to/repo/file1.md',
+    'path': 'file1.md',
+    'score': 1.8,
+  }),
+])
+
+    @pytest.mark.asyncio
+    async def test_gets_data_using_vector_embeddings(repo, snapshot):
+        seagoat = Engine(repo.working_dir)
+        seagoat.analyze_codebase()
+        my_query = "lightweight markup language"
+        results = await seagoat.query(my_query)
+
+        # Tests that results are sorted according to relevance
+        assert results[0].gitfile.path == "file1.md"
+
+        # Tests that results are grouped by file
+        assert len(set(result.gitfile.path for result in results)) == len(list(results))
+
+        # Tests that file lines are included for each result
+>       assert [
+            normalize_full_paths(result.to_json(), repo) for result in results
+        ] == snapshot
+E       AssertionError: assert [+ received] == [- snapshot]
+E           list([
+E             ...
+E               ]),
+E         -     'fullPath': '/path/to/repo/file1.md',
+E         +     'fullPath': '/path/to/repo\\file1.md',
+E               'path': 'file1.md',
+E             ...
+E           ])
+
+tests\test_chroma.py:40: AssertionError
+```
+
 4. **테스트 통과 여부 확인**
    - 경로, 인코딩, 외부 명령어 등에서 에러가 발생하는지 확인
 
