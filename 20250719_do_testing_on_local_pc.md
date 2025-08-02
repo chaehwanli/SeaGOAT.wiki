@@ -34,7 +34,7 @@
    poetry run pytest . -vvs --timeout=300 --cov seagoat --cov-report=xml
    ```
 
-   ``` sh
+``` sh
 C:\GitHubRepo\ch_seagoat\SeaGOAT>poetry run pytest . -vvs --timeout=300 --cov seagoat --cov-report=xml
 Test session starts (platform: win32, Python 3.13.5, pytest 8.4.1, pytest-sugar 1.0.0)
 cachedir: .pytest_cache
