@@ -13,6 +13,22 @@
    poetry install --no-interaction --no-root
    ```
 
+   ``` sh
+   C:\GitHubRepo\ch_seagoat\SeaGOAT>poetry install --no-interaction --no-root
+   ...
+     - Installing halo (0.0.31): Preparing...
+     - Installing ipykernel (6.30.0)
+     - Installing jupyterlab-widgets (3.0.15)
+   ...
+     - Installing syrupy (4.9.1)
+     - Installing waitress (3.0.2)
+
+   C:\GitHubRepo\ch_seagoat\SeaGOAT>poetry install --no-interaction --no-root
+   Installing dependencies from lock file
+
+   No dependencies to install or update
+   ```
+
 3. **테스트 실행**
    ```sh
    poetry run pytest . -vvs --timeout=300 --cov seagoat --cov-report=xml
